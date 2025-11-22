@@ -1,0 +1,133 @@
+/* Custom styles for Star Wars Dex */
+body {
+    background-color: #000;
+    color: #fff;
+    background-image: url('../images/star-wars-bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Helvetica', sans-serif;
+}
+
+/* Header styling */
+header {
+    background-color: rgba(0, 0, 0, 0.7);
+    border-bottom: 2px solid #ffd700;
+    margin-bottom: 20px;
+}
+
+/* Search section styling */
+.search-section {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 800px;
+}
+
+#searchInput {
+    border: 2px solid #ffd700;
+    border-radius: 30px 0 0 30px;
+    background-color: #111;
+    color: white;
+}
+
+#searchInput::placeholder {
+    color: #aaa;
+}
+
+#searchButton {
+    border-radius: 0 30px 30px 0;
+    background-color: #ffd700;
+    border-color: #ffd700;
+    color: #000;
+    font-weight: bold;
+}
+
+#searchButton:hover {
+    background-color: #ffc400;
+    border-color: #ffc400;
+}
+
+/* Character card styling */
+.character-card {
+    background-color: rgba(20, 20, 20, 0.85);
+    border: 1px solid #ffd700;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+}
+
+.character-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-bottom: 2px solid #ffd700;
+}
+
+.character-info {
+    padding: 15px;
+}
+
+.character-info h3 {
+    color: #ffd700;
+    border-bottom: 1px solid #444;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.character-details {
+    font-size: 0.9em;
+}
+
+.character-details p {
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+/* Footer styling */
+footer {
+    background-color: rgba(0, 0, 0, 0.8);
+    border-top: 1px solid #ffd700;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: #ffd700;
+    animation: spin 1s ease-in-out infinite;
+    margin-right: 10px;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* No results styling */
+.no-results {
+    text-align: center;
+    padding: 40px;
+    color: #aaa;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .character-image {
+        height: 200px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+}
